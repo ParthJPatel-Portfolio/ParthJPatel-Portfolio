@@ -109,7 +109,7 @@ Experienced with security tools and technologies including Nessus, Wireshark, Nm
 </td>
 <td width="50%" valign="top">
 
-### 🔐 Secure Application Development
+### 🔐 Secure Application Protocol Proof-of-Concept
 
 **Authenticated Secure Messaging Application**
 
