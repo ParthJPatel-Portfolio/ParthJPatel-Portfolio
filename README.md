@@ -161,7 +161,7 @@ and data protection to align technical controls with organizational objectives
 </tr>
 </table>
 
-## ⚙️ Engineering & Development
+## ⚙️ Computer Engineering Projects
 
 | Project | Technologies | Highlights |
 |---|---|---|
