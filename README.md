@@ -134,7 +134,7 @@ message confidentiality, and integrity
 
 `AWS` `IAM` `Zero Trust` `NIST AI RMF`
 
-- Collaborated in a team of 3 students to assess the security and governance risks associated with a simulated global ERP organization's migration to cloud-based AWS SaaS, covering identity and access management, application security, infrastructure, and data governance
+- Collaborated in a team of 3 students to assess the security and governance risks associated with a fictional global ERP organization's migration to cloud-based AWS SaaS, covering identity and access management, application security, infrastructure, and data governance
 - Designed a proof-of-concept security architecture with 10+ proposed security controls, including IAM, SSO, RBAC, MFA, network segmentation, and API security, with a phased 12-month implementation roadmap
 
 [**→ Explore Project**](https://github.com/ParthJPatel-Portfolio/ERP-Security-Architecture-Case-Study)
@@ -148,7 +148,7 @@ message confidentiality, and integrity
 
 `NIST RMF` `CIS Controls v8.1` `Risk Analysis`
 
-- Collaborated within a team of 4 students to conduct a cybersecurity risk assessment for a fictional simulated healthcare
+- Collaborated within a team of 4 students to conduct a cybersecurity risk assessment for a fictional healthcare
 organization, evaluating 15+ organizational assets, threats, and vulnerabilities
 - Translated technical security findings into clear risk narratives and business-focused recommendations for executive
 understanding
