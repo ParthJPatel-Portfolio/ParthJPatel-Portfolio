@@ -94,7 +94,7 @@ Experienced with security tools and technologies including Nessus, Wireshark, Nm
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Intrusion Detection
+### 🧠 Intrusion Detection System
 
 **Machine Learning-Based IDS**
 
