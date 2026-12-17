@@ -128,7 +128,7 @@ message confidentiality, and integrity
 <tr>
 <td width="50%" valign="top">
 
-### ☁️ Cloud Security Architecture
+### ☁️ Cloud Security Architecture Case Study
 
 **Cloud ERP Security Architecture**
 
