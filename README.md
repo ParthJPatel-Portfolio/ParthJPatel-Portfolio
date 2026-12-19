@@ -37,7 +37,6 @@ Experienced with security tools and technologies including Nessus, Wireshark, Nm
 ![Nessus](https://img.shields.io/badge/Nessus-Vulnerability%20Scanning-00A3E0?style=flat)
 ![Nmap](https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=flat)
 ![Wireshark](https://img.shields.io/badge/Wireshark-Packet%20Analysis-1679A7?style=flat)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=flat)
 ![Kali](https://img.shields.io/badge/Kali%20Linux-Security%20Testing-557C94?style=flat)
 
 **Cloud, Governance & Risk**
