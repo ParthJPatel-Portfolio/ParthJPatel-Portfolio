@@ -21,7 +21,7 @@ Recent Cybersecurity Master's Graduate from Toronto Metropolitan University with
 
 Experienced with security tools and technologies including Nessus, Wireshark, Nmap, and Kali Linux. Also interested in automation, software development, robotics, and hardware/software integration.
 
-> 🤖 **Looking for my computer engineering work?** Jump to [Computer Engineering Projects](#computer-engineering-projects) for robotics, software development, and hardware projects.
+ **Looking for my computer engineering work?** Jump to [Computer Engineering Projects](#computer-engineering-projects) for robotics, software development, and hardware projects.
 ---
 ## 💻 Technical Skills
 
